@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心理学と社会の接点：現代の人間関係と社会構造の理解 (パステルピンク統一版)</title>
+    <!-- Tailwind CSS CDN --><script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* カスタム設定: フォント、背景色、アクセントカラー */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Noto+Sans+JP:wght@100..900&display=swap');
+        :root {
+            /* 修正後の「パステルピンク統一」配色 */
+            --primary-color: #f9a8d4; /* pink-300 (メインのパステルピンク) */
+            --accent-color: #fcc2d7; /* pink-200 (サブの淡いピンク) */
+            --text-color: #831843; /* pink-900 (読みやすい濃いピンク/赤紫系) */
+            --bg-color: #ffffff; /* 完全に白くして明るさを強調 */
+        }
+        body {
+            font-family: 'Noto Sans JP', 'Inter', sans-serif;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            line-height: 1.7;
+        }
+        .section-title {
+            /* メインカラーに合わせてボーダー色を変更 */
+            border-left: 6px solid var(--primary-color);
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .card {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- ヘッダー (ソフトなパステルピンク系に変更) --><header class="bg-pink-400 text-white shadow-lg">
+        <div class="max-w-6xl mx-auto p-4 flex justify-between items-center">
+            <h1 class="text-2xl tracking-tight">心理学と社会学</h1>
+            <nav class="hidden md:block">
+                <a href="#section1" class="ml-6 hover:text-pink-100 transition duration-150">歴史的背景</a>
+                <a href="#section2" class="ml-6 hover:text-pink-100 transition duration-150">重視される理由</a>
+                <a href="#section3" class="ml-6 hover:text-pink-100 transition duration-150">現代社会の役割</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-4 sm:p-8">
+
+        <!-- メインビジュアル/導入 --><section class="mb-12 bg-white p-8 rounded-xl shadow-lg border-t-4 border-pink-300">
+            <h2 class="text-4xl sm:text-5xl mb-4 text-pink-700">
+                「個人」と「集団」の境界を究める
+            </h2>
+            <p class="text-xl text-pink-600 mb-6">
+                心理学はなぜ社会学の中で発展したのか？<br class="sm:hidden">
+                現代社会が複雑化する中で、なぜ人間関係の中の心理学がこれほど重要になったのかを分析する。
+            </p>
+        </section>
+
+        <!-- セクション1: なぜ社会学部の中に心理学科ができたのか？ --><section id="section1" class="mb-16">
+            <h3 class="text-3xl section-title text-pink-700">
+                1. 心理学と社会学の歴史的な接点
+            </h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card bg-white p-6 rounded-lg">
+                    <h4 class="text-xl text-pink-500 mb-3">
+                        学問分野の誕生と境界
+                    </h4>
+                    <ul class="list-disc pl-5 space-y-3 text-pink-800">
+                        <li>心理学（Psychology）: 19世紀後半に、感覚、知覚、学習などの「個人の内面」を実験的に研究する学問として成立した。</li>
+                        <li>社会学（Sociology）: ほぼ同時期に、社会構造、集団、制度などの「集団や社会の外側」を研究する学問として成立した。</li>
+                        <li>両者は「人間」を対象とするが、アプローチが「個」か「集団」かで異なる。</li>
+                    </ul>
+                </div>
+                <div class="card bg-white p-6 rounded-lg">
+                    <h4 class="text-xl text-pink-500 mb-3">
+                        日本の大学における学科編成
+                    </h4>
+                    <ul class="list-disc pl-5 space-y-3 text-pink-800">
+                        <li>戦後の新制大学では、心理学は「哲学科」から分かれるか、「教育学部」や「文学部」で発展することが多かったが、「社会学」との連携も重要視された。</li>
+                        <li>特に、対人行動や集団現象を扱う分野（社会心理学など）は、社会の構造を理解しようとする社会学と密接な関連を持つため、社会学系の学部・学科に組み込まれるケースが多くなった。</li>
+                        <li>これは、単に学科編成上の都合だけでなく、「個人と社会の関係性」を重視する日本の学問的背景が反映されていると言える。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- セクション2: 対人心理学・社会心理学が重視される理由 --><section id="section2" class="mb-16">
+            <h3 class="text-3xl section-title text-pink-700">
+                2. なぜ人間関係の中の心理学が重視されるのか？
+            </h3>
+            <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-8">
+                
+                <!-- カード1: 現代社会の複雑化 --><div class="card bg-white p-6 rounded-lg border-l-4 border-pink-300">
+                    <div class="text-3xl mb-3 text-pink-500">
+                        <svg class="w-8 h-8 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    </div>
+                    <h4 class="text-xl mb-2 text-pink-600">
+                        情報化・グローバル化
+                    </h4>
+                    <p class="text-pink-800">
+                        インターネットやSNSの発達により、人間関係の範囲が無限に広がり、同時に希薄化する側面が生まれた。対人心理学は、匿名性、オンラインでのコミュニケーション、集団極性化などの問題を解明する鍵となる。
+                    </p>
+                </div>
+
+                <!-- カード2: メンタルヘルスの重要性 --><div class="card bg-white p-6 rounded-lg border-l-4 border-pink-300">
+                    <div class="text-3xl mb-3 text-pink-500">
+                        <svg class="w-8 h-8 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                    </div>
+                    <h4 class="text-xl mb-2 text-pink-600">
+                        人間関係ストレスの増大
+                    </h4>
+                    <p class="text-pink-800">
+                        職場、家庭、学校における人間関係のトラブルは、現代のメンタルヘルス問題の主要な原因だ。対人心理学は、共感、信頼の形成、葛藤解決のメカニズムを提供し、個人のウェルビーイング（幸福）を支える。
+                    </p>
+                </div>
+
+                <!-- カード3: 応用分野からの強いニーズ --><div class="card bg-white p-6 rounded-lg border-l-4 border-pink-300">
+                    <div class="text-3xl mb-3 text-pink-500">
+                        <svg class="w-8 h-8 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h4 class="text-xl mb-2 text-pink-600">
+                        組織・社会への応用
+                    </h4>
+                    <p class="text-pink-800">
+                        リーダーシップ、チームビルディング、マーケティング戦略、公共の場での行動誘導（ナッジ）など、社会のあらゆる分野で「人がどのように集団の中で意思決定し、行動するか」の理解が求められている。
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- セクション3: 現代社会のあり方と心理学 --><section id="section3" class="mb-16 bg-white p-8 rounded-xl shadow-lg">
+            <h3 class="text-3xl section-title text-pink-700">
+                3. 現代の社会課題を解決する心理学
+            </h3>
+            <div class="space-y-6 text-pink-800">
+                <div class="p-4 rounded-lg bg-pink-50 border-l-4 border-pink-300">
+                    <h4 class="text-lg mb-1 text-pink-700">
+                        ① 集団行動と世論の分析
+                    </h4>
+                    <p>
+                        SNSでの炎上やフェイクニュースなど、現代の集団現象は流動的だ。社会心理学は、認知バイアスや同調圧力からこれらの現象を分析し、健全な情報社会の基盤を考察する。
+                    </p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-pink-50 border-l-4 border-pink-300">
+                    <h4 class="text-lg mb-1 text-pink-700">
+                        ② 多様性（ダイバーシティ）の受容
+                    </h4>
+                    <p>
+                        グローバル化に伴う多様な価値観の共存は重要である。心理学は、偏見や差別が生まれるメカニズムを解明し、相互理解のための介入方法を提供する。
+                    </p>
+                </div>
+                
+                <div class="p-4 rounded-lg bg-pink-50 border-l-4 border-pink-300">
+                    <h4 class="text-lg mb-1 text-pink-700">
+                        ③ 社会的ウェルビーイングの追求
+                    </h4>
+                    <p>
+                        現代社会は経済成長だけでなく、人々の幸福（Well-being）な暮らしの実現を目指している。心理学は、幸福度の計測やコミュニティの回復力向上を通じ、社会全体の質向上に貢献する。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- フッター (ソフトなパステルピンク系に変更) --><footer class="bg-pink-400 text-white p-6 mt-12">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="text-sm">
+                心理学と社会学は、個人と社会という異なる視点から人間を探求し、現代社会の課題解決に貢献する車の両輪だ。
+            </p>
+            <p class="mt-2 text-xs text-pink-100">
+                &copy; 2024 Academic Analysis
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
